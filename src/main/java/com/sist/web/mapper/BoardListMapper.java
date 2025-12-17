@@ -18,4 +18,11 @@ public interface BoardListMapper {
 	
 	@Select("SELECT CEIL(COUNT(*)/12.0) FROM board")
 	public int BoardTotalPage();
+	
+	@Select("SELECT b_title "
+			+ "FROM (SELECT b_title "
+			+ "FROM board\r\n"
+			+ "ORDER BY b_view_count DESC) "
+			+ "WHERE rownum<=10")
+	public List<BoardListVO> BoardTop10Data();
 }

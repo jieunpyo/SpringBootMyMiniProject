@@ -7,4 +7,5 @@ import com.sist.web.vo.BoardListVO;
 public interface BoardListService {
 	public List<BoardListVO> BoardListData(int page);
 	public int BoardTotalPage();
+	public List<BoardListVO> BoardTop10Data();
 }

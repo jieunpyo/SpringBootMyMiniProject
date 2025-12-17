@@ -102,17 +102,6 @@ input, select, textarea {
 		background-color: #1e252d;
 	}
 
-		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
-			-moz-animation: none !important;
-			-webkit-animation: none !important;
-			-ms-animation: none !important;
-			animation: none !important;
-			-moz-transition: none !important;
-			-webkit-transition: none !important;
-			-ms-transition: none !important;
-			transition: none !important;
-		}
-
 /* Type */
 
 	html {
@@ -181,6 +170,7 @@ input, select, textarea {
 	}
 
 	h1, h2, h3, h4, h5, h6 {
+		text-align: left;
 		font-family: "Source Sans Pro", Helvetica, sans-serif;
 		font-weight: 900;
 		line-height: 1.5;
@@ -3099,6 +3089,17 @@ input, select, textarea {
 		border-color: #eeeeee;
 	}
 
+.pagination {
+    margin-top: 0;
+    margin-bottom: 30px; /* 아래와 거리 */
+    left: 50%;
+    transform: translateX(100%);
+}
+.top10-box {
+    margin-top: 120px; /* 원하는 만큼 조절 */
+    position: relative;
+    left: -700px;
+}
 /* Pagination */
 /*
 	.pagination {
@@ -3269,9 +3270,6 @@ input, select, textarea {
 			width: 100%;
 		}
 
-		body.is-preload #wrapper.fade-in:before {
-			opacity: 1;
-		}
 
 		@media screen and (orientation: portrait) {
 
@@ -3433,21 +3431,6 @@ input, select, textarea {
 				visibility: visible;
 			}
 
-		body.is-preload #intro {
-			-moz-transform: translateY(2rem);
-			-webkit-transform: translateY(2rem);
-			-ms-transform: translateY(2rem);
-			transform: translateY(2rem);
-			opacity: 0;
-		}
-
-			body.is-preload #intro:not(.hidden) + #header + #nav {
-				-moz-transform: translateY(4rem);
-				-webkit-transform: translateY(4rem);
-				-ms-transform: translateY(4rem);
-				transform: translateY(4rem);
-				opacity: 0;
-			}
 
 		@media screen and (max-width: 980px) {
 

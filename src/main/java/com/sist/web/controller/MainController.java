@@ -17,7 +17,7 @@ import lombok.RequiredArgsConstructor;
 @Controller
 @RequiredArgsConstructor
 public class MainController {
-	private final BoardListService BoardListService;
+	private final BoardListService blService;
 	
 	@GetMapping("/")
 	public String BoardListData(@RequestParam(name="page", required = false) String page, Model model) {
@@ -25,8 +25,8 @@ public class MainController {
 			page="1";
 		int curpage=Integer.parseInt(page);
 		int start=(curpage-1)*12;
-		List<BoardListVO> list=BoardListService.BoardListData(start);
-		int totalpage=BoardListService.BoardTotalPage();
+		List<BoardListVO> list=blService.BoardListData(start);
+		int totalpage=blService.BoardTotalPage();
 		
 		final int BLOCK=10;
 		int startPage=((curpage-1)/BLOCK*BLOCK)+1;

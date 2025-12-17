@@ -1,0 +1,35 @@
+package com.sist.web.dao;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+
+import com.sist.web.entity.BoardEntity;
+import com.sist.web.vo.BoardUpdateVO;
+import com.sist.web.vo.BoardVO;
+
+public interface BoardRepository extends JpaRepository<BoardEntity, Integer>{
+	public BoardEntity findByNo(int no);
+	
+	@Query(value="SELECT no,name,subject,TO_CHAR(regdate,'yyyy-mm-dd') as dbday,hit,num "
+			+ "FROM (SELECT no,name,subject,regdate,hit,rownum as num "
+			+ "FROM (SELECT no,name,subject,regdate,hit "
+			+ "FROM board_1 ORDER BY no DESC)) "
+			+ "WHERE num BETWEEN :start AND :end" ,nativeQuery = true)
+	public List<BoardVO> BoardListData(@Param("start")Integer start, @Param("end")Integer end);
+	
+	@Query(value="SELECT CEIL(COUNT(*)/10.0) FROM board_1",nativeQuery = true)
+	public int BoardTotalData();
+	
+	@Query(value="SELECT NVL(MAX(no)+1),1) FROM board_1",nativeQuery = true)
+	public int getMax();
+	
+	@Query(value="SELECT no,name,subject,TO_CHAR(content) as content "
+				+"FROM board_1 WHERE no:no", nativeQuery = true)
+	public BoardUpdateVO BoardUpdateData(@Param("int") int no);
+	
+	
+	
+}

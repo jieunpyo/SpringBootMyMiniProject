@@ -12,18 +12,24 @@ import lombok.RequiredArgsConstructor;
 @Service
 @RequiredArgsConstructor
 public class BoardListServiceImpl implements BoardListService{
-	private final BoardListMapper BoardListMapper;
+	private final BoardListMapper blMapper;
 
 	@Override
 	public List<BoardListVO> BoardListData(int start) {
 		// TODO Auto-generated method stub
-		return BoardListMapper.BoardListData(start);
+		return blMapper.BoardListData(start);
 	}
 
 	@Override
 	public int BoardTotalPage() {
 		// TODO Auto-generated method stub
-		return BoardListMapper.BoardTotalPage();
+		return blMapper.BoardTotalPage();
+	}
+
+	@Override
+	public List<BoardListVO> BoardTop10Data() {
+		// TODO Auto-generated method stub
+		return blMapper.BoardTop10Data();
 	}
 
 
