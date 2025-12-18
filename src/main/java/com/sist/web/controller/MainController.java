@@ -20,13 +20,13 @@ public class MainController {
 	private final BoardListService blService;
 	
 	@GetMapping("/")
-	public String BoardListData(@RequestParam(name="page", required = false) String page, Model model) {
+	public String boardListData(@RequestParam(name="page", required = false) String page, Model model) {
 		if(page==null)
 			page="1";
 		int curpage=Integer.parseInt(page);
 		int start=(curpage-1)*12;
-		List<BoardListVO> list=blService.BoardListData(start);
-		int totalpage=blService.BoardTotalPage();
+		List<BoardListVO> list=blService.boardListData(start);
+		int totalpage=blService.boardTotalPage();
 		
 		final int BLOCK=10;
 		int startPage=((curpage-1)/BLOCK*BLOCK)+1;

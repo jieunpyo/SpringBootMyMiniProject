@@ -15,21 +15,21 @@ public class BoardListServiceImpl implements BoardListService{
 	private final BoardListMapper blMapper;
 
 	@Override
-	public List<BoardListVO> BoardListData(int start) {
+	public List<BoardListVO> boardListData(int start) {
 		// TODO Auto-generated method stub
-		return blMapper.BoardListData(start);
+		return blMapper.boardListData(start);
 	}
 
 	@Override
-	public int BoardTotalPage() {
+	public int boardTotalPage() {
 		// TODO Auto-generated method stub
-		return blMapper.BoardTotalPage();
+		return blMapper.boardTotalPage();
 	}
 
 	@Override
-	public List<BoardListVO> BoardTop10Data() {
+	public List<BoardListVO> boardTop10Data() {
 		// TODO Auto-generated method stub
-		return blMapper.BoardTop10Data();
+		return blMapper.boardTop10Data();
 	}
 
 

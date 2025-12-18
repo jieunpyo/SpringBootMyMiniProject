@@ -3100,6 +3100,18 @@ input, select, textarea {
     position: relative;
     left: -700px;
 }
+.login-box {
+  max-width: 300px;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.login-box input {
+  width: 100%;
+  margin-bottom: 10px;
+  background: #fff;
+}
 /* Pagination */
 /*
 	.pagination {

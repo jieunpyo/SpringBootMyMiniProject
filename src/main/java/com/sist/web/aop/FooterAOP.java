@@ -25,7 +25,7 @@ public class FooterAOP {
 	{
 		HttpServletRequest request=
 				((ServletRequestAttributes)RequestContextHolder.getRequestAttributes()).getRequest();
-		List<BoardListVO> bList=BoardListService.BoardTop10Data();
+		List<BoardListVO> bList=BoardListService.boardTop10Data();
 		request.setAttribute("bList", bList);
 	}
 }
