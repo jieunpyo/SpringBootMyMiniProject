@@ -3100,18 +3100,55 @@ input, select, textarea {
     position: relative;
     left: -700px;
 }
-.login-box {
-  max-width: 300px;
-  margin: 0 auto;
-  text-align: center;
-  margin-bottom: 100px;
+#header {
+  position: relative;
 }
 
-.login-box input {
-  width: 100%;
-  margin-bottom: 10px;
-  background: #fff;
+/* 로그인 위치 최종 조정 */
+.header-login {
+  position: absolute;
+  right: 500px;          /* 아이콘 왼쪽 여백 */
+  top: 50%;
+  transform: translateY(70px);
+  right: 180px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  pointer-events: auto;
+  z-index: 10;
 }
+
+/* 한 줄 고정 */
+.login-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* 글자 */
+.header-login span {
+  font-size: 0.8rem;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* input */
+.header-login input {
+  width: 120px;
+  height: 34px;
+  padding: 0 8px;
+  background: #fff;
+  color: #000;
+}
+
+/* 버튼 */
+.header-login button {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 0.8rem;
+}
+
 /* Pagination */
 /*
 	.pagination {
