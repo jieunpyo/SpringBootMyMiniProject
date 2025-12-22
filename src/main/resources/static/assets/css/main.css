@@ -99,7 +99,7 @@ input, select, textarea {
 	}
 
 	body {
-		background-color: #1e252d;
+		background-color: #ffffff !important;
 	}
 
 /* Type */
@@ -288,7 +288,7 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: #18bfef !important;
+			color: #666666 !important;
 		}
 
 	strong, b {
@@ -2046,7 +2046,7 @@ input, select, textarea {
 		}
 
 	.box {
-		border-color: #eeeeee;
+		border-color: #ffffff;
 	}
 
 /* Button */
@@ -2196,8 +2196,8 @@ input, select, textarea {
 	button,
 	.button {
 		background-color: transparent;
-		box-shadow: inset 0 0 0 2px #212931;
-		color: #212931 !important;
+		box-shadow: inset 0 0 0 2px #666666;
+		color: #666666 !important;
 	}
 
 		input[type="submit"]:hover,
@@ -2205,8 +2205,8 @@ input, select, textarea {
 		input[type="button"]:hover,
 		button:hover,
 		.button:hover {
-			box-shadow: inset 0 0 0 2px #18bfef;
-			color: #18bfef !important;
+			box-shadow: inset 0 0 0 2px #7F7F7F;
+			color: #7F7F7F !important;
 		}
 
 		input[type="submit"].primary,
@@ -2214,9 +2214,9 @@ input, select, textarea {
 		input[type="button"].primary,
 		button.primary,
 		.button.primary {
-			background-color: #212931;
+			background-color: #666666;
 			box-shadow: none;
-			color: #ffffff !important;
+			color: #666666 !important;
 		}
 
 			input[type="submit"].primary:hover,
@@ -2224,7 +2224,7 @@ input, select, textarea {
 			input[type="button"].primary:hover,
 			button.primary:hover,
 			.button.primary:hover {
-				background-color: #18bfef;
+				background-color: #7F7F7F;
 			}
 
 /* Form */
@@ -2473,7 +2473,7 @@ input, select, textarea {
 	input[type="email"],
 	select,
 	textarea {
-		border-color: #eeeeee;
+		border-color: #666666;
 	}
 
 		input[type="text"]:focus,
@@ -2481,7 +2481,7 @@ input, select, textarea {
 		input[type="email"]:focus,
 		select:focus,
 		textarea:focus {
-			border-color: #18bfef;
+			border-color: #666666;
 		}
 
 	select {
@@ -2511,12 +2511,12 @@ input, select, textarea {
 	input[type="radio"]:checked + label:before {
 		background-color: #212931;
 		border-color: #212931;
-		color: #ffffff;
+		color: #666666;
 	}
 
 	input[type="checkbox"]:focus + label:before,
 	input[type="radio"]:focus + label:before {
-		border-color: #18bfef;
+		border-color: #666666;
 	}
 
 	::-webkit-input-placeholder {
@@ -2880,7 +2880,7 @@ input, select, textarea {
 	}
 
 	ul.icons li a.icon:hover:before {
-		color: #18bfef;
+		color: #666666;
 	}
 
 	ul.icons.alt li .icon:before {
@@ -2888,7 +2888,7 @@ input, select, textarea {
 	}
 
 	ul.icons.alt li a.icon:hover:before {
-		box-shadow: inset 0 0 0 2px #18bfef;
+		box-shadow: inset 0 0 0 2px #666666;
 	}
 
 /* Section/Article */
@@ -3089,16 +3089,10 @@ input, select, textarea {
 		border-color: #eeeeee;
 	}
 
-.pagination {
-    margin-top: 0;
-    margin-bottom: 30px; /* 아래와 거리 */
-    left: 50%;
-    transform: translateX(100%);
-}
 .top10-box {
     margin-top: 120px; /* 원하는 만큼 조절 */
     position: relative;
-    left: -700px;
+    text-align: left;
 }
 #header {
   position: relative;
@@ -3107,9 +3101,8 @@ input, select, textarea {
 /* 로그인 위치 최종 조정 */
 .header-login {
   position: absolute;
-  right: 500px;          /* 아이콘 왼쪽 여백 */
-  top: 50%;
-  transform: translateY(70px);
+  top: 0%;
+  transform: translateY(50px);
   right: 180px;
   display: flex;
   align-items: center;
@@ -3129,7 +3122,7 @@ input, select, textarea {
 /* 글자 */
 .header-login span {
   font-size: 0.8rem;
-  color: #fff;
+  color: #666666;
   white-space: nowrap;
 }
 
@@ -3138,8 +3131,6 @@ input, select, textarea {
   width: 120px;
   height: 34px;
   padding: 0 8px;
-  background: #fff;
-  color: #000;
 }
 
 /* 버튼 */
@@ -3283,8 +3274,7 @@ input, select, textarea {
 			left: 0;
 			width: 100%;
 			height: 100%;
-			background-color: #212931;
-			background-image: url("../../images/overlay.png"), linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url("../../images/bg.jpg");
+			background-color: #ffffff;
 			background-size: auto,								auto,														100% auto;
 			background-position: center,								center,														top center;
 			background-repeat: repeat,								no-repeat,													no-repeat;
@@ -3361,38 +3351,38 @@ input, select, textarea {
 	}
 
 		#intro input, #intro select, #intro textarea {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#intro a {
-			color: #ffffff;
+			color: #666666;
 			border-bottom-color: rgba(255, 255, 255, 0.5);
 		}
 
 			#intro a:hover {
 				border-bottom-color: transparent;
-				color: #18bfef !important;
+				color: #666666 !important;
 			}
 
 		#intro strong, #intro b {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#intro h1, #intro h2, #intro h3, #intro h4, #intro h5, #intro h6 {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#intro blockquote {
-			border-left-color: #ffffff;
+			border-left-color: #666666;
 		}
 
 		#intro code {
-			background: rgba(255, 255, 255, 0.075);
-			border-color: #ffffff;
+			background: 666666;
+			border-color: #666666;
 		}
 
 		#intro hr {
-			border-bottom-color: #ffffff;
+			border-bottom-color: #666666;
 		}
 
 		#intro input[type="submit"],
@@ -3401,8 +3391,8 @@ input, select, textarea {
 		#intro button,
 		#intro .button {
 			background-color: transparent;
-			box-shadow: inset 0 0 0 2px #ffffff;
-			color: #ffffff !important;
+			box-shadow: inset 0 0 0 2px #666666;
+			color: #666666 !important;
 		}
 
 			#intro input[type="submit"]:hover,
@@ -3410,8 +3400,8 @@ input, select, textarea {
 			#intro input[type="button"]:hover,
 			#intro button:hover,
 			#intro .button:hover {
-				box-shadow: inset 0 0 0 2px #18bfef;
-				color: #18bfef !important;
+				box-shadow: inset 0 0 0 2px #666666;
+				color: #666666 !important;
 			}
 
 			#intro input[type="submit"].primary,
@@ -3419,9 +3409,9 @@ input, select, textarea {
 			#intro input[type="button"].primary,
 			#intro button.primary,
 			#intro .button.primary {
-				background-color: #ffffff;
+				background-color: #666666;
 				box-shadow: none;
-				color: #1e252d !important;
+				color: #666666 !important;
 			}
 
 				#intro input[type="submit"].primary:hover,
@@ -3429,7 +3419,7 @@ input, select, textarea {
 				#intro input[type="button"].primary:hover,
 				#intro button.primary:hover,
 				#intro .button.primary:hover {
-					background-color: #18bfef;
+					background-color: #7F7F7F;
 				}
 
 		#intro h1 {
@@ -3555,25 +3545,25 @@ input, select, textarea {
 	}
 
 		#header input, #header select, #header textarea {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#header a {
-			color: #ffffff;
-			border-bottom-color: rgba(255, 255, 255, 0.5);
+			color: #666666;
+			border-bottom-color: #666666;
 		}
 
 			#header a:hover {
 				border-bottom-color: transparent;
-				color: #18bfef !important;
+				color: #666666 !important;
 			}
 
 		#header strong, #header b {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#header h1, #header h2, #header h3, #header h4, #header h5, #header h6 {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#header blockquote {
@@ -3596,7 +3586,7 @@ input, select, textarea {
 			transition: border-color 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
 			pointer-events: auto;
 			border-style: solid;
-			border-color: #ffffff;
+			border-color: #666666;
 			border-width: 5px !important;
 			font-family: "Source Sans Pro", Helvetica, sans-serif;
 			font-size: 2.25rem;
@@ -3609,8 +3599,8 @@ input, select, textarea {
 		}
 
 			#header .logo:hover {
-				border-color: #18bfef !important;
-				color: #18bfef !important;
+				border-color: #666666 !important;
+				color: #666666 !important;
 			}
 
 		@media screen and (max-width: 980px) {
@@ -3647,15 +3637,14 @@ input, select, textarea {
 		-webkit-transition: -webkit-transform 1s ease, opacity 1s ease;
 		-ms-transition: -ms-transform 1s ease, opacity 1s ease;
 		transition: transform 1s ease, opacity 1s ease;
-		background: rgba(255, 255, 255, 0.175);
+		background: #666666;
 		height: 4rem;
 		line-height: 4rem;
 		margin: -4rem auto 0 auto;
 		overflow: hidden;
-		padding: 0 2rem 0 0;
 		position: relative;
 		width: calc(100% - 4rem);
-		max-width: 72rem;
+		max-width: 74rem;
 		z-index: 2;
 	}
 
@@ -3664,7 +3653,7 @@ input, select, textarea {
 		}
 
 		#nav ul.icons li a.icon:hover:before {
-			color: #18bfef;
+			color: #ffffff;
 		}
 
 		#nav ul.icons.alt li .icon:before {
@@ -3672,7 +3661,7 @@ input, select, textarea {
 		}
 
 		#nav ul.icons.alt li a.icon:hover:before {
-			box-shadow: inset 0 0 0 2px #18bfef;
+			box-shadow: inset 0 0 0 2px #ffffff;
 		}
 
 		#nav input, #nav select, #nav textarea {
@@ -3681,12 +3670,12 @@ input, select, textarea {
 
 		#nav a {
 			color: #ffffff;
-			border-bottom-color: rgba(255, 255, 255, 0.5);
+			border-bottom-color: #ffffff;
 		}
 
 			#nav a:hover {
 				border-bottom-color: transparent;
-				color: #18bfef !important;
+				color: #ffffff !important;
 			}
 
 		#nav strong, #nav b {
@@ -3754,7 +3743,7 @@ input, select, textarea {
 					}
 
 				#nav ul.links li.active {
-					background-color: #ffffff;
+					background-color: #666666;
 				}
 
 					#nav ul.links li.active a {
@@ -3762,7 +3751,7 @@ input, select, textarea {
 					}
 
 						#nav ul.links li.active a:hover {
-							color: #18bfef !important;
+							color: #666666 !important;
 						}
 
 		#nav ul.icons {
@@ -4006,7 +3995,7 @@ input, select, textarea {
 
 			#footer a:hover {
 				border-bottom-color: transparent;
-				color: #18bfef !important;
+				color: #666666 !important;
 			}
 
 		#footer strong, #footer b {
@@ -4040,8 +4029,8 @@ input, select, textarea {
 		#footer button,
 		#footer .button {
 			background-color: transparent;
-			box-shadow: inset 0 0 0 2px #717981;
-			color: #717981 !important;
+			box-shadow: inset 0 0 0 2px #666666;
+			color: #666666 !important;
 		}
 
 			#footer input[type="submit"]:hover,
@@ -4049,8 +4038,8 @@ input, select, textarea {
 			#footer input[type="button"]:hover,
 			#footer button:hover,
 			#footer .button:hover {
-				box-shadow: inset 0 0 0 2px #18bfef;
-				color: #18bfef !important;
+				box-shadow: inset 0 0 0 2px #666666;
+				color: #666666 !important;
 			}
 
 			#footer input[type="submit"].primary,
@@ -4058,7 +4047,7 @@ input, select, textarea {
 			#footer input[type="button"].primary,
 			#footer button.primary,
 			#footer .button.primary {
-				background-color: #717981;
+				background-color: #666666;
 				box-shadow: none;
 				color: #f5f5f5 !important;
 			}
@@ -4068,7 +4057,7 @@ input, select, textarea {
 				#footer input[type="button"].primary:hover,
 				#footer button.primary:hover,
 				#footer .button.primary:hover {
-					background-color: #18bfef;
+					background-color: #666666;
 				}
 
 		#footer label {
@@ -4088,7 +4077,7 @@ input, select, textarea {
 			#footer input[type="email"]:focus,
 			#footer select:focus,
 			#footer textarea:focus {
-				border-color: #18bfef;
+				border-color: #666666;
 			}
 
 		#footer select {
@@ -4123,7 +4112,7 @@ input, select, textarea {
 
 		#footer input[type="checkbox"]:focus + label:before,
 		#footer input[type="radio"]:focus + label:before {
-			border-color: #18bfef;
+			border-color: #666666;
 		}
 
 		#footer ::-webkit-input-placeholder {
@@ -4151,7 +4140,7 @@ input, select, textarea {
 		}
 
 		#footer ul.icons li a.icon:hover:before {
-			color: #18bfef;
+			color: #666666;
 		}
 
 		#footer ul.icons.alt li .icon:before {
@@ -4159,7 +4148,7 @@ input, select, textarea {
 		}
 
 		#footer ul.icons.alt li a.icon:hover:before {
-			box-shadow: inset 0 0 0 2px #18bfef;
+			box-shadow: inset 0 0 0 2px #666666;
 		}
 
 		#footer header.major .date:before, #footer header.major .date:after {
@@ -4199,14 +4188,14 @@ input, select, textarea {
 		}
 
 			#footer .pagination a:hover {
-				color: #18bfef !important;
-				border-color: #18bfef;
+				color: #666666 !important;
+				border-color: #666666;
 				z-index: 1;
 			}
 
 				#footer .pagination a:hover + a,
 				#footer .pagination a:hover + span {
-					border-left-color: #18bfef;
+					border-left-color: #666666;
 				}
 
 			#footer .pagination a.active {
@@ -4433,38 +4422,38 @@ input, select, textarea {
 	}
 
 		#copyright input, #copyright select, #copyright textarea {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#copyright a {
-			color: #ffffff;
-			border-bottom-color: rgba(255, 255, 255, 0.5);
+			color: #666666;
+			border-bottom-color: #666666;
 		}
 
 			#copyright a:hover {
 				border-bottom-color: transparent;
-				color: #18bfef !important;
+				color: #666666 !important;
 			}
 
 		#copyright strong, #copyright b {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#copyright h1, #copyright h2, #copyright h3, #copyright h4, #copyright h5, #copyright h6 {
-			color: #ffffff;
+			color: #666666;
 		}
 
 		#copyright blockquote {
-			border-left-color: #ffffff;
+			border-left-color: #666666;
 		}
 
 		#copyright code {
-			background: rgba(255, 255, 255, 0.075);
-			border-color: #ffffff;
+			background: #666666;
+			border-color: #666666;
 		}
 
 		#copyright hr {
-			border-bottom-color: #ffffff;
+			border-bottom-color: #666666;
 		}
 
 		#copyright a {
@@ -4563,7 +4552,7 @@ input, select, textarea {
 		}
 
 			#navPanelToggle.alt:hover {
-				background-color: #ffffff;
+				background-color: #666666;
 			}
 
 		@media screen and (max-width: 980px) {

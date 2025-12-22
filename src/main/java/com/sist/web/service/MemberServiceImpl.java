@@ -23,6 +23,7 @@ public class MemberServiceImpl implements MemberService{
 			MemberVO lvo=mMapper.memberData(id);
 			if(pwd.equals(lvo.getPwd()))
 			{
+				vo=lvo;
 				vo.setMsg("OK");
 			} else {
 				vo.setMsg("NOPWD");

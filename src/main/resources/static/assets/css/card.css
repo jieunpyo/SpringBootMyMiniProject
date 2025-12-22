@@ -54,11 +54,10 @@
     color: inherit;
 }
 
-/* 페이지네이션 
+/* 페이지네이션 */
 .pagination {
-    margin: 0;
+    margin-left: 450px !important;
 }
-*/
 
 .pagination > li > a {
     color: #555 !important;
@@ -69,14 +68,14 @@
 }
 
 .pagination > li > a:hover {
-    background-color: #337ab7 !important;
+    background-color: #666666 !important;
     color: #fff !important;
-    border-color: #337ab7 !important;
+    border-color: #666666 !important;
 }
 
 .pagination > .active > a,
 .pagination > .active > a:hover {
-    background-color: #337ab7 !important;
-    border-color: #337ab7 !important;
+    background-color: #666666 !important;
+    border-color: #666666 !important;
     color: #fff !important;
 }

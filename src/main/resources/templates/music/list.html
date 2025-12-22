@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div class="container" style="margin-top: 30px">
+  <div class="row">
+    <div class="col-md-3" th:each="vo:${list}">
+    <div class="thumbnail">
+      <a th:href="@{/music/detail(no=${vo.no})}">
+        <img th:src="${vo.poster}" alt="Lights" style="width:50%">
+        <div class="caption">
+          <p>[[${vo.title}]]</p>
+        </div>
+      </a>
+    </div>
+  </div>
+  
+  <div class="row">
+    <div class="pagination">
+      
+    </div>
+  </div>
+  </div>
+  
+</body>
+</html>

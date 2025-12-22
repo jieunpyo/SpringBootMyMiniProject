@@ -9,33 +9,30 @@
     <div id="header-vue">
       <!-- Header -->
                <header id="header">
-                  <a href="/" class="logo">Massively</a>
+                  <a href="/?b_type=연극/뮤지컬 - 대학로" class="logo">main</a>
                </header>
                
                <div class="login-box header-login">
                 <div class="login-row" th:if="${session.id==null}">
                  <span class="login-label">ID:</span><input type=text ref=id class="input-sm" size=15 v-model="id">
-                 <span class="login-label">PW:</span><input type="password" ref=pwd class="input-sm" size=15 v-model="pwd">
-                 <button type=button class="btn-info btn-sm" @click="login()">로그인</button>
+                 <span class="login-label">PW:</span><input type="password" ref=pwd class="input-sm" size=15 v-model="pwd" @keyup.enter="login()">
+                 <button type=button class="btn-sm" @click="login()">로그인</button>
                  </div>
                  <div class="text-right" th:if="${session.id!=null}">
-                 [[${session.name}]]님 로그인되었습니다
-                 <button type=button @click="logout()">로그아웃</button>
+                 [[${session.name}]]님 로그인되었습니다&nbsp;&nbsp;
+                 <button type=button class="btn-sm" @click="logout()">로그아웃</button>
                 </div>
                 </div>
                
       <!-- Nav -->
          <nav id="nav">
             <ul class="links">
-               <li><a href="/">life Menu</a></li>
+               <li><a href="/?m_cate=연극/뮤지컬 - 대학로">연극/뮤지컬 - 대학로</a></li>
+               <li><a href="/?m_cate=연극/뮤지컬 - 서울">연극/뮤지컬 - 서울</a></li>
+               <li><a href="/?m_cate=전시 - 서울">전시 - 서울</a></li>
+               <li><a href="/?m_cate=액티비티 - 서울">액티비티 - 서울</a></li>
+               <li><a href="/music/list">music</a></li>
                <li><a href="/board/list">커뮤니티</a></li>
-               <li><a href="elements.html">Elements Reference</a></li>
-            </ul>
-            <ul class="icons">
-               <li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-               <li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-               <li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-               <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
             </ul>
          </nav>
          
@@ -78,18 +75,12 @@
                       {
                          location.href="/"
                       }
-                      else if(response.data.msg==='NOID')
+                      else if(response.data.msg==='NOID'||response.data.msg==='NOPWD')
                       {
-                         alert("아이디 존재하지 않습니다")
+                         alert("아이디 또는 비밀번호가 틀렸습니다.")
                          this.id=""
                          this.pwd=""
                          this.$refs.id.focus()
-                      }
-                      else if(response.data.msg==='NOPWD')
-                      {
-                         alert("비밀번호가 틀립니다!!")
-                         this.pwd=""
-                         this.$refs.pwd.focus()
                       }
                    })
                 },

@@ -10,10 +10,10 @@ import com.sist.web.vo.MemberVO;
 @Repository
 public interface MemberMapper {
 	@Select("SELECT COUNT(*) FROM member1 "
-		   +"WHERE id={id}")
+		   +"WHERE id=#{id}")
 	public int memberCount(String id);
 	
 	@Select("SELECT id,name,sex,address,pwd FROM member1 "
-		   +"WHERE id={id}")
+		   +"WHERE id=#{id}")
 	public MemberVO memberData(String id);
 }

@@ -8,8 +8,8 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.context.request.RequestContextHolder;
 import org.springframework.web.context.request.ServletRequestAttributes;
 
-import com.sist.web.service.BoardListService;
-import com.sist.web.vo.BoardListVO;
+import com.sist.web.service.TicketService;
+import com.sist.web.vo.TicketVO;
 
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
@@ -18,14 +18,15 @@ import lombok.RequiredArgsConstructor;
 @Component
 @RequiredArgsConstructor
 public class FooterAOP {
-	private final BoardListService BoardListService;
+	private final TicketService tService;
 	
 	@After("execution(* com.sist.web.controller.*Controller.*(..))")
 	public void after()
 	{
 		HttpServletRequest request=
 				((ServletRequestAttributes)RequestContextHolder.getRequestAttributes()).getRequest();
-		List<BoardListVO> bList=BoardListService.boardTop10Data();
-		request.setAttribute("bList", bList);
+
+		List<TicketVO> tList=tService.ticketTop10Data();
+		request.setAttribute("tList", tList);
 	}
 }
